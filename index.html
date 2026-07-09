@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jr. Técnico Eletricista — Instalações e Manutenções Elétricas</title>
+<meta name="description" content="Instalações elétricas residenciais, comerciais e industriais, energia solar, automação e atendimento de emergência 24h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="circuit-bg"></div>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <nav class="nav">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="#14100a"/></svg>
+      </div>
+      <div>
+        Jr. Técnico Eletricista
+        <span class="sub">Instalações &amp; Manutenção</span>
+      </div>
+    </div>
+    <div class="nav-links" id="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#especializacoes">Especializações</a>
+      <a href="#formacao">Formação</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <button class="nav-cta" onclick="document.getElementById('orcamento').scrollIntoView()">Orçamento grátis</button>
+    <button class="burger" id="burger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#sobre">Sobre</a>
+  <a href="#especializacoes">Especializações</a>
+  <a href="#formacao">Formação</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#orcamento">Orçamento</a>
+  <a href="#contato">Contato</a>
+  <button class="nav-cta" onclick="document.getElementById('orcamento').scrollIntoView()">Orçamento grátis</button>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <canvas id="lightning-canvas"></canvas>
+  <div class="hero-glow"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Atendimento 24h para emergências elétricas</div>
+        <h1>Instalações elétricas com <em>precisão de engenheiro</em> e segurança normativa.</h1>
+        <p class="lead">Projetos residenciais, comerciais e industriais, energia solar e automação — executados por profissionais certificados, do diagnóstico ao laudo técnico final.</p>
+        <div class="hero-actions">
+          <a href="#orcamento" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+            Solicitar orçamento
+          </a>
+          <a href="#contato" class="btn btn-ghost">Falar com um eletricista</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> Laudo NR-10 incluso</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg> Registro CREA/CFT ativo</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Emergência em até 60 min</div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Painel de indicadores</h3>
+        <div class="hero-stats">
+          <div class="stat-block"><div class="stat-num"><span class="counter" data-target="12">0</span>+</div><div class="stat-label">Anos de atuação</div></div>
+          <div class="stat-block"><div class="stat-num"><span class="counter" data-target="1400">0</span>+</div><div class="stat-label">Projetos entregues</div></div>
+          <div class="stat-block"><div class="stat-num"><span class="counter" data-target="24">0</span>h</div><div class="stat-label">Plantão de emergência</div></div>
+          <div class="stat-block"><div class="stat-num"><span class="counter" data-target="98">0</span>%</div><div class="stat-label">Clientes satisfeitos</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= SOBRE ================= -->
+<section id="sobre">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <div class="eyebrow"><span class="dot"></span> Sobre a Fulgor</div>
+        <h2>Engenharia elétrica aplicada com transparência do primeiro contato ao pós-obra.</h2>
+        <p>Atuamos com instalações e manutenções elétricas seguindo a NBR 5410 e as normas regulamentadoras NR-10 e NR-35, unindo experiência de campo a ferramentas modernas de diagnóstico — como termografia e testes de isolamento — para entregar instalações seguras, duráveis e prontas para auditoria.</p>
+        <div class="diff-list">
+          <div class="diff-item">
+            <div class="diff-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+            <div><h4>Segurança normativa</h4><p>Todo serviço segue NBR 5410, NR-10 e NR-35, com laudo técnico documentado ao final da obra.</p></div>
+          </div>
+          <div class="diff-item">
+            <div class="diff-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+            <div><h4>Tecnologia e automação</h4><p>Projetos de automação residencial e monitoramento de consumo integrados à instalação elétrica.</p></div>
+          </div>
+          <div class="diff-item">
+            <div class="diff-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l2-7 4 14 2-7h6"/></svg></div>
+            <div><h4>Orçamento transparente</h4><p>Valores detalhados por etapa, sem taxas ocultas, com opções de material apresentadas antes da execução.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-visual reveal">
+        <h3 style="font-size:.9rem;color:var(--text-2);text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px;">Checklist de cada projeto</h3>
+        <div class="pv-line"><span class="pv-dot"></span><span>Diagnóstico e medição de cargas <strong>— concluído</strong></span></div>
+        <div class="pv-line"><span class="pv-dot"></span><span>Dimensionamento de disjuntores <strong>— NBR 5410</strong></span></div>
+        <div class="pv-line"><span class="pv-dot"></span><span>Teste de isolamento e aterramento <strong>— aprovado</strong></span></div>
+        <div class="pv-line"><span class="pv-dot"></span><span>Inspeção termográfica final <strong>— sem pontos quentes</strong></span></div>
+        <div class="pv-line"><span class="pv-dot"></span><span>Emissão de laudo técnico <strong>— PDF assinado</strong></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= ESPECIALIZAÇÕES ================= -->
+<section id="especializacoes">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="dot"></span> Especializações</div>
+      <h2>Uma equipe, todas as frentes da instalação elétrica.</h2>
+      <p>Toque ou passe o mouse sobre cada card para ver o detalhamento técnico do serviço.</p>
+    </div>
+
+    <div class="spec-grid" id="spec-grid">
+      <!-- cards injected by JS -->
+    </div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= PROCESSO ================= -->
+<section id="processo">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow" style="margin-left:auto;margin-right:auto;"><span class="dot"></span> Como trabalhamos</div>
+      <h2>Do primeiro contato ao laudo final, em 5 etapas.</h2>
+    </div>
+    <div class="process-row reveal">
+      <div class="process-step"><div class="process-num">01</div><h4>Diagnóstico</h4><p>Visita técnica e levantamento de cargas e riscos.</p></div>
+      <div class="process-step"><div class="process-num">02</div><h4>Orçamento</h4><p>Proposta detalhada por etapa, material e prazo.</p></div>
+      <div class="process-step"><div class="process-num">03</div><h4>Execução</h4><p>Instalação conforme cronograma e normas técnicas.</p></div>
+      <div class="process-step"><div class="process-num">04</div><h4>Testes &amp; laudo</h4><p>Medições finais e emissão de laudo técnico.</p></div>
+      <div class="process-step"><div class="process-num">05</div><h4>Garantia</h4><p>Suporte pós-obra e manutenção preventiva.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= FORMAÇÃO ================= -->
+<section id="formacao">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow" style="margin-left:auto;margin-right:auto;"><span class="dot"></span> Formação &amp; certificações</div>
+      <h2>Qualificação técnica que sustenta cada serviço.</h2>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-org">Formação técnica</span>
+        <h4>Técnico em Eletrotécnica</h4>
+        <p>Formação técnica completa em instalações elétricas de baixa e média tensão, circuitos e comandos.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-org">Segurança do trabalho</span>
+        <h4>NR-10 — Segurança em Instalações e Serviços em Eletricidade</h4>
+        <p>Certificação atualizada periodicamente, com reciclagem dentro do prazo legal.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-org">Segurança do trabalho</span>
+        <h4>NR-35 — Trabalho em Altura</h4>
+        <p>Habilitação para serviços em postes, telhados e estruturas elevadas.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-org">Registro profissional</span>
+        <h4>Registro CREA/CFT ativo</h4>
+        <p>Responsabilidade técnica formalizada para emissão de laudos e ART.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-org">Especialização</span>
+        <h4>Energia Solar Fotovoltaica On-Grid</h4>
+        <p>Dimensionamento, instalação e homologação junto à concessionária local.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <span class="tl-org">Especialização</span>
+        <h4>Automação Predial e Residencial</h4>
+        <p>Integração de iluminação, climatização e segurança via protocolos KNX e Zigbee.</p>
+      </div>
+    </div>
+
+    <div class="cert-badges reveal">
+      <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> NBR 5410</div>
+      <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> NR-10</div>
+      <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> NR-35</div>
+      <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> CREA/CFT</div>
+      <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> ART emitida</div>
+    </div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section id="depoimentos">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow" style="margin-left:auto;margin-right:auto;"><span class="dot"></span> Depoimentos</div>
+      <h2>Quem já contratou, recomenda.</h2>
+    </div>
+
+    <div class="testi-wrap reveal">
+      <div class="testi-track" id="testi-track"></div>
+      <div class="testi-controls" id="testi-dots"></div>
+    </div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow" style="margin-left:auto;margin-right:auto;"><span class="dot"></span> Dúvidas frequentes</div>
+      <h2>Perguntas que recebemos com frequência.</h2>
+    </div>
+    <div class="faq-list reveal" id="faq-list"></div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= ORÇAMENTO ================= -->
+<section id="orcamento" class="quote-section">
+  <div class="wrap">
+    <div class="quote-grid">
+      <div class="quote-info reveal">
+        <div class="eyebrow"><span class="dot"></span> Orçamento sem compromisso</div>
+        <h2>Conte o que precisa. Respondemos em poucas horas.</h2>
+        <p>Preencha o formulário com os detalhes do serviço — quanto mais informação, mais preciso é o orçamento. Você pode enviar direto pelo WhatsApp ou por e-mail.</p>
+        <div class="quote-steps">
+          <div class="quote-step"><div class="n">1</div><p><strong>Você descreve o serviço</strong>Tipo de instalação, urgência e localização.</p></div>
+          <div class="quote-step"><div class="n">2</div><p><strong>Analisamos e retornamos</strong>Contato por WhatsApp ou telefone com dúvidas e prazos.</p></div>
+          <div class="quote-step"><div class="n">3</div><p><strong>Visita técnica (se necessário)</strong>Para orçamentos mais complexos, agendamos uma visita gratuita.</p></div>
+          <div class="quote-step"><div class="n">4</div><p><strong>Proposta final</strong>Você recebe o orçamento detalhado por etapa e material.</p></div>
+        </div>
+      </div>
+
+      <form class="quote-form" id="quote-form" novalidate>
+        <div class="form-row">
+          <div class="field" id="f-nome">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome">
+            <div class="err">Informe seu nome.</div>
+          </div>
+          <div class="field" id="f-telefone">
+            <label for="telefone">Telefone / WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(11) 91234-5678">
+            <div class="err">Informe um telefone válido.</div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field" id="f-email">
+            <label for="email">E-mail (opcional)</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com">
+          </div>
+          <div class="field" id="f-servico">
+            <label for="servico">Tipo de serviço</label>
+            <select id="servico" name="servico">
+              <option value="">Selecione</option>
+              <option>Instalação residencial</option>
+              <option>Instalação comercial / industrial</option>
+              <option>Quadro de distribuição / disjuntores</option>
+              <option>Energia solar fotovoltaica</option>
+              <option>Automação residencial</option>
+              <option>Padrão de entrada / regularização</option>
+              <option>Manutenção preventiva / laudo NR-10</option>
+              <option>Emergência</option>
+              <option>Outro</option>
+            </select>
+            <div class="err">Selecione o tipo de serviço.</div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Urgência</label>
+          <div class="urgency-group" id="urgency-group">
+            <label class="urgency-opt" data-value="Normal"><input type="radio" name="urgencia" value="Normal">Normal</label>
+            <label class="urgency-opt" data-value="Preciso em breve"><input type="radio" name="urgencia" value="Preciso em breve">Em breve</label>
+            <label class="urgency-opt" data-value="Emergência"><input type="radio" name="urgencia" value="Emergência">Emergência</label>
+          </div>
+        </div>
+
+        <div class="field" id="f-endereco">
+          <label for="endereco">Bairro / cidade</label>
+          <input type="text" id="endereco" name="endereco" placeholder="Ex: Osasco - SP">
+        </div>
+
+        <div class="field" id="f-descricao">
+          <label for="descricao">Descreva o que precisa</label>
+          <textarea id="descricao" name="descricao" placeholder="Ex: troca de quadro de disjuntores em apartamento de 70m², disjuntor está desarmando sozinho."></textarea>
+          <div class="err">Descreva brevemente o serviço.</div>
+        </div>
+
+        <div class="form-submit-row">
+          <button type="submit" class="btn btn-whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.5-8.3zM12 21.8c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.7 9.7 0 0 1 2.2 12c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.8-9.8 9.8z"/></svg>
+            Enviar via WhatsApp
+          </button>
+          <button type="submit" class="btn btn-ghost" data-mail="1">Enviar por e-mail</button>
+        </div>
+        <p class="form-note">Ao enviar, você será direcionado ao WhatsApp ou ao seu aplicativo de e-mail com a mensagem já preenchida.</p>
+        <div class="form-success" id="form-success">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          <span>Tudo certo! Preenchemos sua mensagem — confirme o envio no aplicativo que abriu.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="circuit-divider"><div class="divider-node"></div></div>
+
+<!-- ================= CONTATO ================= -->
+<section id="contato">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="dot"></span> Contato</div>
+      <h2>Fale direto com quem vai executar o serviço.</h2>
+      <p>Atendemos toda a região e cidades vizinhas, com plantão de emergência 24 horas.</p>
+    </div>
+
+    <div class="contact-grid reveal">
+      <div class="contact-card">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.4 2.1L8 10.2a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c1 .4 2 .6 3 .7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <div><h4>Telefone / WhatsApp</h4><p><a class="link" href="https://wa.me/5511912345678" target="_blank" rel="noopener">(11) 91234-5678</a></p></div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg></div>
+        <div><h4>E-mail</h4><p><a class="link" href="mailto:contato@fulgorenergia.com.br">contato@fulgorenergia.com.br</a></p></div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h4>Área de atendimento</h4><p>Osasco, Barueri, Alphaville e Grande São Paulo</p></div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <div><h4>Horário</h4><p>Seg a Sex 8h–19h · Sáb 8h–13h · Emergência 24h</p></div>
+      </div>
+    </div>
+
+    <div class="coverage-panel reveal">
+      <div class="coverage-radar">
+        <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+        <div class="sweep"></div>
+        <div class="center-dot"></div>
+      </div>
+      <div>
+        <h4>Cobertura em tempo real</h4>
+        <p>Equipes posicionadas na região metropolitana para reduzir o tempo de resposta em chamados de emergência.</p>
+        <div class="social-row">
+          <a class="social-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a class="social-btn" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a class="social-btn" href="https://wa.me/5511912345678" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.5-8.3zM12 21.8c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.7 9.7 0 0 1 2.2 12c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.8-9.8 9.8z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section>
+  <div class="wrap">
+    <div class="cta-final reveal">
+      <h2>Pronto para uma instalação elétrica sem dor de cabeça?</h2>
+      <p>Solicite um orçamento agora e receba uma resposta ainda hoje.</p>
+      <div class="hero-actions">
+        <a href="#orcamento" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+          Solicitar orçamento
+        </a>
+        <a href="https://wa.me/5511912345678" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.5-8.3zM12 21.8c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.7 9.7 0 0 1 2.2 12c0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.4 9.8-9.8 9.8z"/></svg>
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand" style="margin-bottom:14px;">
+          <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="#14100a"/></svg></div>
+          Jr Técnico Eletricista
+        </div>
+        <p>Instalações e manutenções elétricas residenciais, comerciais e industriais, com segurança normativa e atendimento 24h.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#especializacoes">Especializações</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#orcamento">Orçamento</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Serviços</h5>
+        <ul>
+          <li><a href="#especializacoes">Instalações residenciais</a></li>
+          <li><a href="#especializacoes">Energia solar</a></li>
+          <li><a href="#especializacoes">Automação</a></li>
+          <li><a href="#especializacoes">Emergência 24h</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="https://wa.me/5511912345678" target="_blank" rel="noopener">(11) 91234-5678</a></li>
+          <li><a href="mailto:contato@fulgorenergia.com.br">contato@fulgorenergia.com.br</a></li>
+          <li><a href="#contato">Osasco - SP e região</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Jr Técnico Eletricista. Todos os direitos reservados.</span>
+      <span class="mono">CREA/CFT ativo · NR-10 · NR-35</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
